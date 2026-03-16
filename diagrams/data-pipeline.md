@@ -2,7 +2,7 @@
 
 ## Sources to Outputs
 
-The pipeline ingests 19 CMS and third-party sources, runs 29 DuckDB transforms, and produces 34 parquet tables that the scoring engine reads at runtime.
+The pipeline ingests 19 CMS and third-party sources, runs 29 DuckDB transforms, and produces 34 parquet tables. In production these are synced to Postgres (Cloud SQL) with 52 indexes covering all key lookup patterns; locally the scoring engine reads them directly via DuckDB.
 
 ```mermaid
 flowchart TB
