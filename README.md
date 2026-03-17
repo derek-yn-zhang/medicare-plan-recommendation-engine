@@ -73,7 +73,7 @@ Hit@K is intentionally not the optimization target. The system recommends plans 
 
 ## Results (MA)
 
-- **47%** of users are recommended a plan that saves money vs. what they enrolled in
+- **47%** of users are recommended a plan that saves money vs. what they enrolled in, and those recommendations also score higher on trust, extras, and predictability
 - **$377/yr** average savings for those users ($422K total across the evaluated base)
 - For the 53% who would pay more: average extra cost is **$23/yr**, and 100% gain improvements on trust, extras, or predictability
 - **97.1%** pass rate on property-based validation checks (score bounds, dominance, monotonicity, perturbation stability)
